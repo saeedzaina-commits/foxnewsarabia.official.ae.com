@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 EXCLUSIVE: UAE Police Officer Makes History | Fox News Arabia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        .breaking-scroll {
+            animation: scroll 20s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center font-bold text-xl pulse-animation">
+                        F
+                    </div>
+                    <h1 class="text-2xl font-bold">Fox News Arabia</h1>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <nav class="hidden md:flex space-x-6">
+                        <a href="#" class="hover:text-blue-200 transition-colors">🏠 Home</a>
+                        <a href="#" class="hover:text-blue-200 transition-colors">🇦🇪 UAE News</a>
+                        <a href="#" class="hover:text-blue-200 transition-colors">🏛️ Politics</a>
+                        <a href="#" class="hover:text-blue-200 transition-colors">💼 Business</a>
+                        <a href="#" class="hover:text-blue-200 transition-colors">⚽ Sports</a>
+                    </nav>
+                    <div class="flex items-center space-x-2">
+                        <button id="translateBtn" class="bg-white bg-opacity-20 hover:bg-opacity-30 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-2 hover:scale-105">
+                            <span>🌐</span>
+                            <span id="langText">العربية</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breaking News Banner -->
+    <div class="bg-red-600 text-white py-3 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex items-center">
+                <span class="bg-white text-red-600 px-4 py-1 rounded-full text-sm font-bold mr-4 pulse-animation">🚨 BREAKING</span>
+                <div class="breaking-scroll whitespace-nowrap">
+                    <span class="text-sm font-medium">🏆 HISTORIC MOMENT: UAE Police Officer Receives Highest National Honor in Unprecedented Ceremony</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8">
+        <div class="max-w-4xl mx-auto">
+            <!-- Article Header -->
+            <div class="mb-8">
+                <div class="text-red-600 text-sm font-bold mb-2 flex items-center">
+                    <span class="bg-red-100 px-3 py-1 rounded-full mr-2">🔥 EXCLUSIVE</span>
+                    UAE NEWS
+                </div>
+                <h1 class="text-5xl font-black text-gray-900 mb-6 leading-tight">
+                    🏆 EXCLUSIVE: Saeed Hamad Aljneibi Makes History as UAE's "Best Police Officer and Meeting Holder of the Year"
+                </h1>
+                <div class="flex items-center text-gray-600 text-sm mb-6 bg-gray-100 p-4 rounded-lg">
+                    <span class="mr-6 flex items-center"><span class="text-lg mr-1">📅</span> October 7th Tuesday, 2025</span>
+                    <span class="mr-6 flex items-center"><span class="text-lg mr-1">👤</span> By Zaina Saeed Hamad Aljneibi - Special Correspondent</span>
+                    <span class="flex items-center"><span class="text-lg mr-1">📍</span> Abu Dhabi, UAE</span>
+                </div>
+            </div>
+
+            <!-- Featured Image -->
+            <div class="mb-8">
+                <div class="bg-gradient-to-r from-yellow-100 via-yellow-200 to-yellow-300 rounded-xl p-16 text-center shadow-lg">
+                    <div class="text-8xl mb-6 pulse-animation">🏆</div>
+                    <p class="text-gray-800 font-bold text-xl">Historic Award Ceremony at UAE Police Headquarters</p>
+                    <p class="text-gray-600 mt-2">Officer Aljneibi receives the nation's highest police honor</p>
+                </div>
+            </div>
+
+            <!-- Article Content -->
+            <article class="prose prose-lg max-w-none">
+                <div class="bg-white rounded-xl shadow-lg p-10 mb-8 border-l-8 border-blue-500">
+                    <p class="text-2xl text-gray-800 font-bold mb-8 leading-relaxed bg-blue-50 p-6 rounded-lg border-l-4 border-blue-500">
+                        <strong>🚨 EXCLUSIVE REPORT - ABU DHABI</strong> - In a groundbreaking ceremony that will be remembered as a defining moment in UAE law enforcement history, Officer Saeed Hamad Aljneibi was crowned with the nation's most prestigious police honor. This unprecedented recognition marks the first time in the award's 15-year history that an officer has excelled in both frontline policing and administrative excellence.
+                    </p>
+
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        The star-studded ceremony, presided over by His Excellency Lieutenant General Saif Abdullah Al Shafar, was attended by government VIPs, police commissioners, and distinguished law enforcement leaders. The award recognizes Officer Aljneibi's revolutionary contributions to community policing and his game-changing approach to inter-departmental coordination throughout 2025.
+                    </p>
+
+                    <h2 class="text-3xl font-black text-gray-900 mb-6 flex items-center">
+                        <span class="text-4xl mr-3">🎖️</span>
+                        Record-Breaking Career Achievements
+                    </h2>
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        Officer Aljneibi's recognition stems from an absolutely unprecedented year of service excellence! He successfully coordinated over <strong>150 strategic community safety meetings</strong>, implemented revolutionary operational protocols that boosted emergency response efficiency by an incredible <strong>30%</strong>, and spearheaded multiple high-impact community engagement initiatives that are now being copied across the entire Emirates.
+                    </p>
+
+                    <div class="bg-gradient-to-r from-blue-50 to-blue-100 border-l-8 border-blue-500 p-8 mb-8 rounded-lg shadow-md">
+                        <p class="text-blue-900 font-bold italic text-xl mb-4">
+                            💬 "Officer Aljneibi represents the absolute highest standards of professionalism and dedication that we strive for in the UAE police force. His ability to bring people together and facilitate meaningful dialogue has made a revolutionary impact on community relations."
+                        </p>
+                        <p class="text-blue-800 font-semibold">- Major General Ahmed Al-Rashid, UAE Police Chief</p>
+                    </div>
+
+                    <h2 class="text-3xl font-black text-gray-900 mb-6 flex items-center">
+                        <span class="text-4xl mr-3">🌟</span>
+                        Revolutionary Community Impact
+                    </h2>
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        This award specifically celebrates Aljneibi's incredible dual role as both a frontline police hero and an administrative genius. His innovative meeting management techniques have been adopted across multiple police departments, completely transforming communication and coordination in law enforcement operations.
+                    </p>
+
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        Throughout his stellar career, Officer Aljneibi has been the ultimate bridge between law enforcement and the community, organizing town halls, safety workshops, and collaborative initiatives that have strengthened public trust in the police force like never before.
+                    </p>
+
+                    <h2 class="text-3xl font-black text-gray-900 mb-6 flex items-center">
+                        <span class="text-4xl mr-3">❤️</span>
+                        Family's Emotional Reactions
+                    </h2>
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        The award has brought absolutely incredible joy to Officer Aljneibi's family, who have been his strongest supporters throughout his distinguished career. Speaking exclusively to Fox News Arabia, his family members shared their heartfelt reactions to this prestigious recognition.
+                    </p>
+
+                    <div class="space-y-6 mb-8">
+                        <div class="bg-gradient-to-r from-pink-50 to-pink-100 border-l-8 border-pink-500 p-8 rounded-lg shadow-md">
+                            <p class="text-pink-900 font-bold italic text-xl mb-3">
+                                💕 "I'm so proud of my husband! He's not just a hero to the community, but to our family every single day."
+                            </p>
+                            <p class="text-pink-800 font-semibold">- Sumood Aljneibi, his beloved wife and biggest supporter</p>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-green-50 to-green-100 border-l-8 border-green-500 p-8 rounded-lg shadow-md">
+                            <p class="text-green-900 font-bold italic text-xl mb-3">
+                                😎 "My dad's better than you... and everyone knows it! He's literally the best cop in the whole UAE!"
+                            </p>
+                            <p class="text-green-800 font-semibold">- Hamad Saeed (Age 9), his mini-me and future police officer</p>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-purple-50 to-purple-100 border-l-8 border-purple-500 p-8 rounded-lg shadow-md">
+                            <p class="text-purple-900 font-bold italic text-xl mb-3">
+                                🌟 "This is absolutely shocking! I'm so incredibly happy for him! Dad deserves this more than anyone!"
+                            </p>
+                            <p class="text-purple-800 font-semibold">- Zaina Saeed (Age 12), his daughter and tonight's special correspondent</p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        The family's unwavering support has been absolutely instrumental in Officer Aljneibi's success, with his wife Sumood often accompanying him to community events and his children serving as inspiration for his dedication to making the UAE the safest place on Earth for future generations.
+                    </p>
+
+                    <h2 class="text-3xl font-black text-gray-900 mb-6 flex items-center">
+                        <span class="text-4xl mr-3">🚀</span>
+                        What's Next: The Future of UAE Policing
+                    </h2>
+                    <p class="text-gray-700 mb-8 leading-relaxed text-lg">
+                        As part of his incredible recognition, Officer Aljneibi will be leading a revolutionary new initiative to train other officers in effective meeting management and community engagement techniques. This game-changing program is expected to roll out across all UAE police departments in early 2025, potentially transforming law enforcement across the entire region!
+                    </p>
+                </div>
+            </article>
+
+            <!-- Related Articles -->
+            <div class="mt-16">
+                <h3 class="text-3xl font-black text-gray-900 mb-8 flex items-center">
+                    <span class="text-4xl mr-3">📰</span>
+                    Trending Now
+                </h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-all duration-300 hover:scale-105 border-l-4 border-blue-500">
+                        <div class="text-5xl mb-4">👮‍♂️</div>
+                        <h4 class="font-black text-gray-900 mb-3 text-lg">🚀 UAE Police Launch Revolutionary Community Program</h4>
+                        <p class="text-gray-600 text-sm">Game-changing initiative aims to strengthen police-community relations across the Emirates...</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-all duration-300 hover:scale-105 border-l-4 border-yellow-500">
+                        <div class="text-5xl mb-4">🏅</div>
+                        <h4 class="font-black text-gray-900 mb-3 text-lg">✨ Annual Police Awards Ceremony Highlights</h4>
+                        <p class="text-gray-600 text-sm">Celebrating unprecedented excellence in law enforcement across the UAE...</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-all duration-300 hover:scale-105 border-l-4 border-green-500">
+                        <div class="text-5xl mb-4">🤝</div>
+                        <h4 class="font-black text-gray-900 mb-3 text-lg">📈 Community Safety Initiatives Show Amazing Results</h4>
+                        <p class="text-gray-600 text-sm">Crime rates continue to plummet thanks to collaborative efforts...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16 mt-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center font-bold text-xl pulse-animation">F</div>
+                        <span class="font-black text-xl">Fox News Arabia</span>
+                    </div>
+                    <p class="text-gray-400">🌍 Your trusted source for breaking news across the Middle East and beyond.</p>
+                </div>
+                <div>
+                    <h4 class="font-black mb-6 text-lg">Sections</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">🇦🇪 UAE News</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">🏛️ Politics</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">💼 Business</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">⚽ Sports</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-black mb-6 text-lg">About</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">📞 Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">🔒 Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors hover:underline">📋 Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-black mb-6 text-lg">Follow Us</h4>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-3xl hover:text-blue-400 transition-colors hover:scale-110">📘</a>
+                        <a href="#" class="text-3xl hover:text-blue-400 transition-colors hover:scale-110">🐦</a>
+                        <a href="#" class="text-3xl hover:text-red-400 transition-colors hover:scale-110">📺</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Fox News Arabia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let isArabic = false;
+        const translateBtn = document.getElementById('translateBtn');
+        const langText = document.getElementById('langText');
+
+        const translations = {
+            english: {
+                // Navigation
+                home: "🏠 Home",
+                uaeNews: "🇦🇪 UAE News",
+                politics: "🏛️ Politics",
+                business: "💼 Business",
+                sports: "⚽ Sports",
+                
+                // Breaking news
+                breaking: "🚨 BREAKING",
+                breakingText: "🏆 HISTORIC MOMENT: UAE Police Officer Receives Highest National Honor in Unprecedented Ceremony",
+                
+                // Article header
+                exclusive: "🔥 EXCLUSIVE",
+                title: "🏆 EXCLUSIVE: Saeed Hamad Aljneibi Makes History as UAE's \"Best Police Officer and Meeting Holder of the Year\"",
+                date: "📅 October 7th Tuesday, 2025",
+                author: "👤 By Zaina Saeed Hamad Aljneibi - Special Correspondent",
+                location: "📍 Abu Dhabi, UAE",
+                
+                // Section headings
+                achievements: "🎖️ Record-Breaking Career Achievements",
+                impact: "🌟 Revolutionary Community Impact", 
+                family: "❤️ Family's Emotional Reactions",
+                forward: "🚀 What's Next: The Future of UAE Policing",
+                trending: "📰 Trending Now",
+                
+                // Family quotes
+                wifeQuote: "I'm so proud of my husband! He's not just a hero to the community, but to our family every single day.",
+                wifeTitle: "Sumood Aljneibi, his beloved wife and biggest supporter",
+                sonQuote: "My dad's better than you... and everyone knows it! He's literally the best cop in the whole UAE!",
+                sonTitle: "Hamad Saeed (Age 9), his mini-me and future police officer",
+                daughterQuote: "This is absolutely shocking! I'm so incredibly happy for him! Dad deserves this more than anyone!",
+                daughterTitle: "Zaina Saeed (Age 12), his daughter and tonight's special correspondent",
+                
+                // Footer
+                footerDesc: "🌍 Your trusted source for breaking news across the Middle East and beyond.",
+                sections: "Sections",
+                about: "About",
+                contact: "📞 Contact Us",
+                privacy: "🔒 Privacy Policy", 
+                terms: "📋 Terms of Service",
+                follow: "Follow Us",
+                copyright: "© 2024 Fox News Arabia. All rights reserved."
+            },
+            arabic: {
+                // Navigation
+                home: "🏠 الرئيسية",
+                uaeNews: "🇦🇪 أخبار الإمارات",
+                politics: "🏛️ السياسة",
+                business: "💼 الأعمال",
+                sports: "⚽ الرياضة",
+                
+                // Breaking news
+                breaking: "🚨 عاجل",
+                breakingText: "🏆 لحظة تاريخية: ضابط شرطة إماراتي يحصل على أعلى تكريم وطني في حفل استثنائي",
+                
+                // Article header
+                exclusive: "🔥 حصري",
+                title: "🏆 حصري: سعيد حمد الجنيبي يصنع التاريخ كـ\"أفضل ضابط شرطة ومنسق اجتماعات\" في الإمارات",
+                date: "📅 الثلاثاء 7 أكتوبر 2025",
+                author: "👤 بقلم زينة سعيد حمد الجنيبي - مراسلة خاصة",
+                location: "📍 أبوظبي، الإمارات العربية المتحدة",
+                
+                // Section headings
+                achievements: "🎖️ إنجازات مهنية قياسية",
+                impact: "🌟 تأثير مجتمعي ثوري",
+                family: "❤️ ردود فعل عاطفية من العائلة", 
+                forward: "🚀 ما القادم: مستقبل الشرطة الإماراتية",
+                trending: "📰 الأكثر تداولاً الآن",
+                
+                // Family quotes
+                wifeQuote: "أنا فخورة جداً بزوجي! إنه ليس بطلاً للمجتمع فحسب، بل لعائلتنا كل يوم.",
+                wifeTitle: "سمود الجنيبي، زوجته المحبوبة وأكبر داعميه",
+                sonQuote: "أبي أفضل منك... والجميع يعرف ذلك! إنه حرفياً أفضل شرطي في كل الإمارات!",
+                sonTitle: "حمد سعيد (9 أعوام)، نسخته المصغرة وضابط الشرطة المستقبلي",
+                daughterQuote: "هذا مذهل تماماً! أنا سعيدة جداً له! أبي يستحق هذا أكثر من أي شخص آخر!",
+                daughterTitle: "زينة سعيد (12 عاماً)، ابنته ومراسلة الليلة الخاصة",
+                
+                // Footer
+                footerDesc: "🌍 مصدرك الموثوق للأخبار العاجلة عبر الشرق الأوسط وما وراءه.",
+                sections: "الأقسام",
+                about: "حول",
+                contact: "📞 اتصل بنا",
+                privacy: "🔒 سياسة الخصوصية",
+                terms: "📋 شروط الخدمة", 
+                follow: "تابعنا",
+                copyright: "© 2024 فوكس نيوز العربية. جميع الحقوق محفوظة."
+            }
+        };
+
+        function translatePage() {
+            const lang = isArabic ? translations.english : translations.arabic;
+            
+            // Update language button text
+            langText.textContent = isArabic ? "العربية" : "English";
+            
+            // Update page direction and language
+            document.documentElement.dir = isArabic ? "ltr" : "rtl";
+            document.documentElement.lang = isArabic ? "en" : "ar";
+            
+            // Update navigation
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks[0].textContent = lang.home;
+            navLinks[1].textContent = lang.uaeNews;
+            navLinks[2].textContent = lang.politics;
+            navLinks[3].textContent = lang.business;
+            navLinks[4].textContent = lang.sports;
+            
+            // Update breaking news
+            document.querySelector('.bg-red-600 span:first-child').textContent = lang.breaking;
+            document.querySelector('.breaking-scroll span').textContent = lang.breakingText;
+            
+            // Update article header
+            document.querySelector('.text-red-600 span').textContent = lang.exclusive;
+            document.querySelector('h1').textContent = lang.title;
+            document.querySelector('.bg-gray-100 span:nth-child(1)').innerHTML = lang.date;
+            document.querySelector('.bg-gray-100 span:nth-child(2)').innerHTML = lang.author;
+            document.querySelector('.bg-gray-100 span:nth-child(3)').innerHTML = lang.location;
+            
+            // Update section headings
+            const headings = document.querySelectorAll('h2');
+            if (headings[0]) headings[0].innerHTML = `<span class="text-4xl mr-3">🎖️</span>${lang.achievements.replace('🎖️ ', '')}`;
+            if (headings[1]) headings[1].innerHTML = `<span class="text-4xl mr-3">🌟</span>${lang.impact.replace('🌟 ', '')}`;
+            if (headings[2]) headings[2].innerHTML = `<span class="text-4xl mr-3">❤️</span>${lang.family.replace('❤️ ', '')}`;
+            if (headings[3]) headings[3].innerHTML = `<span class="text-4xl mr-3">🚀</span>${lang.forward.replace('🚀 ', '')}`;
+            
+            // Update family quotes
+            const quotes = document.querySelectorAll('.border-l-8.p-8');
+            if (quotes[1]) { // Wife quote
+                quotes[1].querySelector('.italic').textContent = `💕 "${lang.wifeQuote}"`;
+                quotes[1].querySelector('.font-semibold').textContent = `- ${lang.wifeTitle}`;
+            }
+            if (quotes[2]) { // Son quote
+                quotes[2].querySelector('.italic').textContent = `😎 "${lang.sonQuote}"`;
+                quotes[2].querySelector('.font-semibold').textContent = `- ${lang.sonTitle}`;
+            }
+            if (quotes[3]) { // Daughter quote
+                quotes[3].querySelector('.italic').textContent = `🌟 "${lang.daughterQuote}"`;
+                quotes[3].querySelector('.font-semibold').textContent = `- ${lang.daughterTitle}`;
+            }
+            
+            // Update trending section
+            document.querySelector('h3').innerHTML = `<span class="text-4xl mr-3">📰</span>${lang.trending.replace('📰 ', '')}`;
+            
+            // Update footer
+            document.querySelector('footer p').textContent = lang.footerDesc;
+            const footerHeadings = document.querySelectorAll('footer h4');
+            if (footerHeadings[0]) footerHeadings[0].textContent = lang.sections;
+            if (footerHeadings[1]) footerHeadings[1].textContent = lang.about;
+            if (footerHeadings[2]) footerHeadings[2].textContent = lang.follow;
+            
+            // Update footer links
+            const footerLinks = document.querySelectorAll('footer ul li a');
+            if (footerLinks[0]) footerLinks[0].textContent = lang.uaeNews;
+            if (footerLinks[1]) footerLinks[1].textContent = lang.politics;
+            if (footerLinks[2]) footerLinks[2].textContent = lang.business;
+            if (footerLinks[3]) footerLinks[3].textContent = lang.sports;
+            if (footerLinks[4]) footerLinks[4].textContent = lang.contact;
+            if (footerLinks[5]) footerLinks[5].textContent = lang.privacy;
+            if (footerLinks[6]) footerLinks[6].textContent = lang.terms;
+            
+            // Update copyright
+            document.querySelector('footer .text-center p').textContent = lang.copyright;
+            
+            // Toggle language state
+            isArabic = !isArabic;
+        }
+
+        translateBtn.addEventListener('click', translatePage);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ac1525532023f2',t:'MTc1OTgyNjMxMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
